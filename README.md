@@ -1,5 +1,5 @@
 # Intro-to-CSS
-css {https://github.com/dylanlli/IntroCSS/}
+css {https://github.com/dylanlli/IntrotoCSS/}
 
 
 
