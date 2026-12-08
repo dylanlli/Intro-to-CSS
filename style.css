@@ -1,10 +1,19 @@
-h1  {color:blue; 
-     font-size:12px; 
-    }
+body.colorPageOne {
+     background-color:#e61d7e;
+}
+colorPageTwo {
+     background-color:#70a9al;
+}
 
-div{background-color: yellow;
-      width:200px;
-      height:  100px;
+body.colorpagethree {
+     animation: colorShift 5s infinite alternate;  
+}
+     @keyframes colorshift {
+          0%     {background-color: #ff40e4; }
+          50%     {background-color: #97fe01;}
+          100%     {background-color: #14b8c4;}
      }
 
-p {  color:green;
+h1{
+     font-size:30px
+     
